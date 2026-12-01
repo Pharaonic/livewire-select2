@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Pharaonic\Livewire\Select2\Tests\Browser\Fixtures;
 
+use Illuminate\Contracts\View\View;
 use Livewire\Component;
 
 /**
@@ -15,7 +16,7 @@ final class LegacyDemo extends Component
     public $country = '2';
 
     /** @var array<int, string> */
-    public $labels = ['a', 'custom'];
+    public array $labels = ['a', 'custom'];
 
     /** @var mixed */
     public $city = null;
@@ -34,7 +35,7 @@ final class LegacyDemo extends Component
         $this->country = $value;
     }
 
-    public function render()
+    public function render(): View
     {
         return view('fixtures::legacy-demo');
     }

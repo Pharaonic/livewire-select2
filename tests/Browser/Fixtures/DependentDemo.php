@@ -4,6 +4,7 @@ declare(strict_types=1);
 
 namespace Pharaonic\Livewire\Select2\Tests\Browser\Fixtures;
 
+use Illuminate\Contracts\View\View;
 use Livewire\Component;
 
 final class DependentDemo extends Component
@@ -26,7 +27,7 @@ final class DependentDemo extends Component
     public $subject = '';
 
     /** @var array<int, mixed> */
-    public $changes = [];
+    public array $changes = [];
 
     public function subjectChanged(): void
     {
@@ -39,7 +40,7 @@ final class DependentDemo extends Component
         $this->morphed = '';
     }
 
-    public function render()
+    public function render(): View
     {
         return view('fixtures::dependent-demo', ['groups' => self::GROUPS[(string) $this->level] ?? []]);
     }
