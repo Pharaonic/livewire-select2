@@ -68,10 +68,7 @@ final class Script
             .'endif; unset($__pharaonicSelect2Options); ?>';
     }
 
-    /**
-     * @param  mixed  $options
-     */
-    public static function validate($options): void
+    public static function validate(mixed $options): void
     {
         if (! is_array($options)) {
             throw new InvalidArgumentException(self::message('options_not_array'));
