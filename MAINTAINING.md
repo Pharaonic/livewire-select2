@@ -31,6 +31,7 @@ Versions are `N.minor.patch`, where `N` is the Livewire major. Releases 1.0.0 to
 - The shorthand attributes `data-tags`, `data-clear`, `data-search-off`, `data-parent` (on when present, off with `"false"`; `data-parent` without a value means the closest `.modal`, `<dialog>`, or `[role="dialog"]`), and `data-template`, plus `data-options`, which overrides them.
 - `data-image` on `<option>` and the `pharaonic-select2-image` class, through the default templates.
 - A select with `wire:change` gets a native `change` event after its value is written.
+- The `select2` translation namespace, its `messages.*` keys in English and Arabic, and the `pharaonic`, `pharaonic-translations`, and `select2-translations` publish tags. The `livewire-select2` tag publishes only the deprecated script, so it never also publishes translations.
 - `window.Pharaonic.select2.define()`, the ESM `define` export, the named-function option list, and the error codes `invalid-function`, `function-conflict`, and `select2-missing`.
 - Deprecated, kept for the whole line: `<x-pharaonic-select2::scripts />`, the `livewire-select2` publish tag, `Pharaonic.Select2.init()`/`.load()`, and the `pharaonic.select2.init`/`pharaonic.select2.load` events.
 
