@@ -4,20 +4,18 @@ declare(strict_types=1);
 
 namespace Pharaonic\Livewire\Select2\Tests\Browser\Fixtures;
 
+use Illuminate\Contracts\View\View;
 use Livewire\Component;
 
 final class TemplatesDemo extends Component
 {
-    /** @var mixed */
-    public $country = 'eg';
+    public mixed $country = 'eg';
 
-    /** @var mixed */
-    public $other = 'jo';
+    public mixed $other = 'jo';
 
-    /** @var mixed */
-    public $pick = 'red';
+    public mixed $pick = 'red';
 
-    public function render()
+    public function render(): View
     {
         return view('fixtures::templates-demo');
     }
