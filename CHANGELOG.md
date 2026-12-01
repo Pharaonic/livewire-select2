@@ -2,6 +2,16 @@
 
 All notable changes to this project are documented here.
 
+## 2.1.0 - Unreleased
+
+### Added
+
+- English and Arabic translations of the directive's error messages, under the `select2` namespace. Publish them with the `pharaonic`, `pharaonic-translations`, or `select2-translations` tag to change them. English messages are unchanged.
+
+### Changed
+
+- Documentation: the minimal example now shows the whole path, a full layout and the full-page component route; the script endpoint's request, response, and caching are documented; the upgrade guide is now the last page and also covers moving to Livewire 3.
+
 ## 2.0.1 - 2026-10-24
 
 ### Changed

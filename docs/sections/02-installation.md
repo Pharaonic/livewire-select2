@@ -16,7 +16,7 @@ Install the package with Composer, keep jQuery and Select2 on the page, and load
 composer require pharaonic/livewire-select2
 ```
 
-Composer also installs `pharaonic/livewire-assistant`. Laravel discovers both service providers automatically. There is nothing to publish and no configuration file.
+Composer also installs `pharaonic/livewire-assistant`. Laravel discovers both service providers automatically. There is nothing to publish and no configuration file. To change the package's error messages, publish its English and Arabic translations with `php artisan vendor:publish --tag=select2-translations`.
 
 :::warning Composer and unmaintained releases
 Livewire 2.12.7 and later have no known advisories, but every Laravel 7, 8, 9, and 10 release has security advisories that no release in its major fixes. Recent Composer versions refuse to install or update the framework until you allow them. If you accept the risk, allow these packages in your application's `composer.json`:
@@ -40,7 +40,10 @@ Read [Compatibility](#compatibility) before accepting the risk.
 Load jQuery and Select2 the way you already do, then add `@livewireSelect2Scripts` to your layout. It can go before or after `@livewireScripts`.
 
 ```blade title="resources/views/layouts/app.blade.php"
+<!DOCTYPE html>
+<html lang="en">
 <head>
+    <meta charset="utf-8">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/css/select2.min.css">
     <script src="https://cdn.jsdelivr.net/npm/jquery@3.7.1/dist/jquery.min.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/select2@4.1.0-rc.0/dist/js/select2.min.js"></script>
@@ -52,6 +55,7 @@ Load jQuery and Select2 the way you already do, then add `@livewireSelect2Script
     @livewireScripts
     @livewireSelect2Scripts
 </body>
+</html>
 ```
 
 The directive renders two `<script>` tags: the Livewire Assistant runtime and this integration. Each is rendered once per page, even when layouts, partials, and `@livewireAssistantScripts` ask for it again.

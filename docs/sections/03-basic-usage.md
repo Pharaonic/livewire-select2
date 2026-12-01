@@ -9,15 +9,16 @@ A Select2 field is a normal `<select>` with `data-pharaonic="select2"` and `wire
 
 namespace App\Http\Livewire;
 
+use Illuminate\Contracts\View\View;
 use Livewire\Component;
 
 class Profile extends Component
 {
-    public $country = '2';
+    public ?string $country = '2';
 
-    public $languages = ['ar'];
+    public array $languages = ['ar'];
 
-    public function render()
+    public function render(): View
     {
         return view('livewire.profile');
     }
@@ -44,6 +45,16 @@ class Profile extends Component
     </div>
 </div>
 ```
+
+### The Route
+
+```php title="routes/web.php"
+use App\Http\Livewire\Profile;
+
+Route::get('/profile', Profile::class);
+```
+
+Livewire 2 renders the full-page component in `{{ $slot }}` of `layouts.app`, the layout from [Installation](#installation).
 
 That is all. The first select shows Jordan; picking Egypt sets `$country` to `"1"`; `$this->country = '2'` on the server selects Jordan again. The second select holds an array.
 
