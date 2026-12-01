@@ -5,6 +5,7 @@ declare(strict_types=1);
 namespace Pharaonic\Livewire\Select2;
 
 use Illuminate\Support\Facades\Blade;
+use Illuminate\Support\Facades\Lang;
 use Illuminate\Support\Facades\URL;
 use InvalidArgumentException;
 
@@ -34,7 +35,7 @@ final class Script
             $hash = hash_file('sha256', self::path());
 
             if ($hash === false) {
-                throw new InvalidArgumentException('The Pharaonic Livewire Select2 script is missing: '.self::path());
+                throw new InvalidArgumentException(self::message('script_missing', ['path' => self::path()]));
             }
 
             self::$version = substr($hash, 0, 16);
@@ -56,7 +57,7 @@ final class Script
         $runtime = is_callable($assistant) ? $assistant('$__pharaonicSelect2Options') : null;
 
         if (! is_string($runtime)) {
-            throw new InvalidArgumentException('@livewireSelect2Scripts needs the @livewireAssistantScripts directive of pharaonic/livewire-assistant.');
+            throw new InvalidArgumentException(self::message('assistant_missing'));
         }
 
         return '<?php $__pharaonicSelect2Options = '.$options.'; \\'.self::class.'::validate($__pharaonicSelect2Options); ?>'
@@ -73,19 +74,19 @@ final class Script
     public static function validate($options): void
     {
         if (! is_array($options)) {
-            throw new InvalidArgumentException('The options of @livewireSelect2Scripts must be an array.');
+            throw new InvalidArgumentException(self::message('options_not_array'));
         }
 
         $unknown = array_diff(array_keys($options), ['nonce']);
 
         if ($unknown !== []) {
-            throw new InvalidArgumentException('Unknown @livewireSelect2Scripts option: '.implode(', ', $unknown).'. The only option is "nonce".');
+            throw new InvalidArgumentException(self::message('unknown_option', ['options' => implode(', ', $unknown)]));
         }
 
         $nonce = $options['nonce'] ?? null;
 
         if ($nonce !== null && ! is_string($nonce)) {
-            throw new InvalidArgumentException('The "nonce" option of @livewireSelect2Scripts must be a string.');
+            throw new InvalidArgumentException(self::message('nonce_not_string'));
         }
     }
 
@@ -102,5 +103,17 @@ final class Script
 
         // wire:navigate re-runs body scripts unless they are marked to run once.
         return '<script src="'.e($src).'" data-navigate-once="true"'.$nonceAttribute.'></script>';
+    }
+
+    /**
+     * A message from the select2 translation namespace, in the current locale.
+     *
+     * @param  array<string, string>  $replace
+     */
+    private static function message(string $key, array $replace = []): string
+    {
+        $message = Lang::get('select2::messages.'.$key, $replace);
+
+        return is_string($message) ? $message : $key;
     }
 }
