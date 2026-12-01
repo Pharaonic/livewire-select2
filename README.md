@@ -12,8 +12,7 @@
   <a href="https://packagist.org/packages/pharaonic/livewire-select2" target="_blank"><img src="https://poser.pugx.org/pharaonic/livewire-select2/downloads" alt="Packagist Downloads"></a>
 </p>
 
-<h3 align="center">Select2 for Livewire components.</h3>
-<h5 align="center">Two-way <code>wire:model</code> binding, dynamic and dependent selects, and templates, built on Livewire Assistant.</h5>
+<h3 align="center">Select2 for Livewire components, with two-way <code>wire:model</code> binding, dynamic and dependent selects, and templates.</h3>
 <br>
 
 ## Installation
@@ -51,7 +50,7 @@ Read the full [Livewire Select2 documentation](https://pharaonic.dev/packages/li
 
 ## Support & Security
 
-See [SUPPORT.md](SUPPORT.md) and [SECURITY.md](SECURITY.md).
+See [SUPPORT.md](SUPPORT.md), [SECURITY.md](SECURITY.md), and [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

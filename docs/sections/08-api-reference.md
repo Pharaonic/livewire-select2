@@ -62,3 +62,27 @@ Deprecated aliases, on `window.Pharaonic.Select2`:
 | `Pharaonic\Livewire\Select2\Select2ServiceProvider` | Auto-discovered service provider |
 | `<x-pharaonic-select2::scripts />` | Deprecated: renders `@livewireSelect2Scripts` |
 | `livewire-select2` publish tag | Deprecated: copies the script to `public/vendor/pharaonic/pharaonic.select2.min.js` |
+| `select2::messages.*` | Error messages of the directive, in English and Arabic |
+| `pharaonic`, `pharaonic-translations`, `select2-translations` publish tags | Copy the translations to `resources/lang/vendor/select2` |
+
+### Script Endpoint
+
+The directive points at this route; you never call it yourself, but proxies and CSP rules see it.
+
+```http no-copy
+GET /pharaonic/livewire-select2/select2.js?id=0d8eee40cb71f6d7 HTTP/1.1
+```
+
+```http no-copy
+HTTP/1.1 200 OK
+Content-Type: application/javascript; charset=utf-8
+Cache-Control: immutable, max-age=31536000, public
+X-Content-Type-Options: nosniff
+```
+
+| Request | Response |
+| --- | --- |
+| `id` matches the hash of the installed script | `200`, cached for a year (`immutable`) |
+| `id` is missing or outdated | `200`, same script, `Cache-Control: no-cache` |
+
+The route has no middleware group, so it starts no session and sets no cookies. It takes no other parameters and returns no error responses of its own.

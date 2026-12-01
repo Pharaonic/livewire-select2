@@ -2,6 +2,16 @@
 
 All notable changes to this project are documented here.
 
+## 1.4.0 - Unreleased
+
+### Added
+
+- English and Arabic translations of the directive's error messages, under the `select2` namespace. Publish them with the `pharaonic`, `pharaonic-translations`, or `select2-translations` tag to change them. English messages are unchanged.
+
+### Changed
+
+- Documentation: the minimal example now shows the whole path, a full layout with `@yield('content')` and the `Route::livewire()` route; the script endpoint's request, response, and caching are documented; a new Upgrade Guide covers the deprecated aliases, releases 1.0 to 1.2, and moving to Livewire 2.
+
 ## 1.3.2 - 2026-10-24
 
 ### Changed
