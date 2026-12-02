@@ -65,7 +65,7 @@ These keep working on every 4.x release.
 - jQuery and Select2 4 remain your application's dependencies.
 - Laravel 10 and 11 no longer receive security fixes.
 
-## 3.1.0 - Unreleased
+## 3.1.0 - 2026-12-02
 
 ### Added
 
@@ -128,7 +128,7 @@ These keep working on every 3.x release.
 - jQuery and Select2 4 remain your application's dependencies.
 - Laravel 10 and 11 no longer receive security fixes.
 
-## 2.1.0 - Unreleased
+## 2.1.0 - 2026-12-02
 
 ### Added
 
@@ -196,7 +196,7 @@ These keep working on every 2.x release.
 - jQuery and Select2 4 remain your application's dependencies.
 - Laravel 7, 8, 9, and 10 no longer receive security fixes.
 
-## 1.4.0 - Unreleased
+## 1.4.0 - 2026-12-02
 
 ### Added
 
