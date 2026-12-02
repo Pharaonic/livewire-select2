@@ -23,4 +23,7 @@ items:
   - icon: package
     title: No Node build
     text: "Loads with `@livewireSelect2Scripts`, or as an ES module for Vite and other bundlers."
+  - icon: bot
+    title: AI Ready
+    text: "Ships a Laravel Boost guideline, so on Laravel 10.49+ `php artisan boost:install` teaches Claude Code, Cursor, Codex or Copilot the package."
 ---
