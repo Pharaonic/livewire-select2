@@ -4,18 +4,18 @@ declare(strict_types=1);
 
 namespace Pharaonic\Livewire\Select2\Tests\Browser\Fixtures;
 
+use Illuminate\Contracts\View\View;
 use Livewire\Component;
 
 final class Select2Demo extends Component
 {
-    /** @var mixed */
-    public $country = '2';
+    public mixed $country = '2';
 
     /** @var array<int, string> */
-    public $tags = ['a'];
+    public array $tags = ['a'];
 
     /** @var array<string, mixed> */
-    public $filters = ['size' => null];
+    public array $filters = ['size' => null];
 
     public bool $show = true;
 
@@ -42,7 +42,7 @@ final class Select2Demo extends Component
         $this->show = ! $this->show;
     }
 
-    public function render()
+    public function render(): View
     {
         $this->renders++;
 

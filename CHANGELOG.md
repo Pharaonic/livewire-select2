@@ -2,6 +2,16 @@
 
 All notable changes to this project are documented here.
 
+## 3.1.0 - Unreleased
+
+### Added
+
+- English and Arabic translations of the directive's error messages, under the `select2` namespace. Publish them with the `pharaonic`, `pharaonic-translations`, or `select2-translations` tag to change them. English messages are unchanged.
+
+### Changed
+
+- Documentation: the minimal example now shows the whole path, the `components.layouts.app` layout and the full-page component route; the script endpoint's request, response, and caching are documented; the upgrade guide is now the last page and also covers moving from 2.x and to Livewire 4.
+
 ## 3.0.0 - 2026-10-24
 
 The 3.x line for Livewire 3. Releases 1.0.0 to 1.2.0 were built for Livewire 2; Livewire 3 applications on them move here with `composer require pharaonic/livewire-select2:^3.0`. The documentation's upgrade guide lists every change.
