@@ -36,6 +36,9 @@ final class FixtureApplication
         $app['config']->set('session.driver', 'cookie');
         $app['config']->set('livewire.middleware_group', 'web');
         $app['view']->addNamespace('fixtures', __DIR__.'/../views');
+        // The documented layouts::app and livewire.profile views, for the Basic Usage route.
+        $app['view']->addLocation(__DIR__.'/../views/docs');
+        $app['view']->prependNamespace('layouts', __DIR__.'/../views/docs/layouts');
 
         Livewire::component('select2-demo', Select2Demo::class);
         Livewire::component('legacy-demo', LegacyDemo::class);
@@ -46,10 +49,14 @@ final class FixtureApplication
         Livewire::component('dependent-demo', DependentDemo::class);
         Livewire::component('templates-demo', TemplatesDemo::class);
         Livewire::component('defer-demo', DeferDemo::class);
+        Livewire::component('profile', Profile::class);
 
         Route::middleware('web')->group(function (): void {
             Route::get('/{fixture}', fn (string $fixture) => view('fixtures::page', ['fixture' => $fixture]))
                 ->where('fixture', implode('|', self::FIXTURES));
+
+            // docs/sections/03-basic-usage.md
+            Route::livewire('/profile', Profile::class);
         });
     }
 }

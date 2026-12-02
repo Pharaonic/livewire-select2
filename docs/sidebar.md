@@ -2,7 +2,6 @@
   - [Overview](#overview)
   - [Installation](#installation)
   - [Basic Usage](#basic-usage)
-  - [Upgrading from 1.2](#upgrading)
 - Usage
   - [Binding](#binding)
   - [Options](#options)
@@ -14,5 +13,9 @@
 - Examples
   - [Use Cases](#examples)
   - [Troubleshooting](#troubleshooting)
+- Advanced
+  - [AI Ready](#ai-ready)
 - Community
   - [Contributors](#contributors)
+- Upgrades
+  - [Upgrade Guide](#upgrade-guide)

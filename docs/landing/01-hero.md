@@ -9,6 +9,8 @@ badges:
     color: purple
   - label: "{package.downloadsShort}+ downloads"
     color: blue
+  - label: AI Ready · Laravel Boost
+    color: violet
 eyebrow: "{package.name}"
 title: Select2 that speaks
 highlight: wire:model
@@ -27,4 +29,4 @@ labels:
   copied: Copied!
 ---
 
-Livewire Select2 turns any `<select>` in a Livewire component into a Select2 widget bound to a property in both directions. Rows added with `wire:click`, dependent dropdowns, nested components, and modals keep working without custom JavaScript.
+Livewire Select2 turns any `<select>` in a Livewire component into a Select2 widget bound to a property in both directions. Rows added with `wire:click`, dependent dropdowns, nested components, and modals keep working without custom JavaScript. It is AI ready: `php artisan boost:install` teaches your coding agent the whole package through Laravel Boost.
