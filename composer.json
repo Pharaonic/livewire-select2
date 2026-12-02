@@ -36,7 +36,7 @@
     "laravel/pint": "^1.5",
     "orchestra/testbench": "^5.20 || ^6.25 || ^7.0 || ^8.0",
     "pestphp/pest": "^1.23",
-    "phpstan/phpstan": "^2.1",
+    "phpstan/phpstan": "^2.1.1",
     "phpunit/phpunit": "^9.6.33"
   },
   "autoload": {
@@ -85,6 +85,7 @@
           "league/commonmark": "No fixed release within Laravel 7; the application chooses the framework release.",
           "league/flysystem": "No fixed release within Laravel 7 or 8; the application chooses the framework release.",
           "symfony/http-foundation": "Symfony 6.0 through Laravel 9 on PHP 8.0; no fixed release there. The application chooses the framework release.",
+          "symfony/http-kernel": "Symfony 6.0 through Laravel 9 on PHP 8.0; no fixed release there. The application chooses the framework release.",
           "symfony/mailer": "Symfony 6.0 through Laravel 9 on PHP 8.0; no fixed release there. The application chooses the framework release.",
           "symfony/mime": "Symfony 6.0 through Laravel 9 on PHP 8.0; no fixed release there. The application chooses the framework release.",
           "symfony/process": "Symfony 6.0 through Laravel 9 on PHP 8.0; no fixed release there. The application chooses the framework release.",
