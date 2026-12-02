@@ -4,21 +4,19 @@ declare(strict_types=1);
 
 namespace Pharaonic\Livewire\Select2\Tests\Browser\Fixtures;
 
+use Illuminate\Contracts\View\View;
 use Livewire\Component;
 
 final class DeferDemo extends Component
 {
-    /** @var mixed */
-    public $draft = '';
+    public mixed $draft = '';
 
-    /** @var mixed */
-    public $saved = null;
+    public mixed $saved = null;
 
-    /** @var mixed */
-    public $topic = '';
+    public mixed $topic = '';
 
     /** @var array<int, mixed> */
-    public $topics = [];
+    public array $topics = [];
 
     public function save(): void
     {
@@ -30,7 +28,7 @@ final class DeferDemo extends Component
         $this->topics[] = $this->topic;
     }
 
-    public function render()
+    public function render(): View
     {
         return view('fixtures::defer-demo');
     }
