@@ -1,5 +1,7 @@
 # Dependabot only opens PRs against develop. Version lines (N.x) receive
 # tooling updates through the normal port flow, retested on their own PHP range.
+# Dependabot reads this file from develop only, so a directory that exists on a
+# single line is listed here with that line as its target branch.
 version: 2
 updates:
   - package-ecosystem: composer
@@ -12,6 +14,19 @@ updates:
     groups:
       development-dependencies:
         dependency-type: development
+
+  # Pint for the 1.x line, which runs on PHP 7.4 and keeps Pint in tools/pint.
+  - package-ecosystem: composer
+    directory: "/tools/pint"
+    target-branch: "1.x"
+    labels:
+      - "area: dependencies"
+    schedule:
+      interval: weekly
+    groups:
+      pint:
+        patterns:
+          - "*"
 
   - package-ecosystem: npm
     directory: "/"
