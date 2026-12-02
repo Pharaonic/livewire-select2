@@ -6,6 +6,7 @@ All notable changes to this project are documented here.
 
 ### Added
 
+- Laravel Boost resources: a guideline and the `select2-development` skill, installed with `php artisan boost:install`. Boost 2 (Laravel 11.45.3+, 12.41.1+, and 13) installs both; Boost 1 (Laravel 10.49+) installs the guideline.
 - English and Arabic translations of the directive's error messages, under the `select2` namespace. Publish them with the `pharaonic`, `pharaonic-translations`, or `select2-translations` tag to change them. English messages are unchanged.
 
 ### Changed
