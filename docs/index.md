@@ -19,13 +19,13 @@ breadcrumbs:
 card:
   topic: forms
   icon: menu
-  tags: livewire select2 select dropdown wire:model tags autocomplete jquery
+  tags: livewire select2 select dropdown wire:model tags autocomplete jquery ai-ready laravel-boost
   description: Select2 for Livewire components, with two-way wire:model binding, dynamic and dependent selects, templates, and automatic cleanup.
 
 seo:
   title: "{package.fullName} - Select2 with wire:model for Livewire"
   description: "{package.name} binds Select2 to Livewire components with two-way wire:model sync, dependent selects, and templates. {package.downloadsShort}+ downloads, {package.license} licensed."
-  keywords: livewire select2, select2 livewire, wire:model select2, livewire dropdown, livewire tags, laravel select2
+  keywords: livewire select2, select2 livewire, wire:model select2, livewire dropdown, livewire tags, laravel select2, laravel boost, ai ready
   author: Pharaonic
   images:
     - "{package.cover}"

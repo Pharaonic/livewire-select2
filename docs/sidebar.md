@@ -13,6 +13,8 @@
 - Examples
   - [Use Cases](#examples)
   - [Troubleshooting](#troubleshooting)
+- Advanced
+  - [AI Ready](#ai-ready)
 - Community
   - [Contributors](#contributors)
 - Upgrades
