@@ -4,12 +4,13 @@ declare(strict_types=1);
 
 namespace Pharaonic\Livewire\Select2\Tests\Browser\Fixtures;
 
+use Illuminate\Contracts\View\View;
 use Livewire\Component;
 
 final class RowsDemo extends Component
 {
     /** @var array<int, array<string, mixed>> */
-    public $rows = [['product' => null]];
+    public array $rows = [['product' => null]];
 
     public function addRow(): void
     {
@@ -21,7 +22,7 @@ final class RowsDemo extends Component
         unset($this->rows[$index]);
     }
 
-    public function render()
+    public function render(): View
     {
         return view('fixtures::rows-demo');
     }
