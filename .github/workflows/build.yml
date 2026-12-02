@@ -283,7 +283,7 @@ jobs:
           composer archive --format=zip --dir=/tmp/pharaonic-ci-archive --file=package
           unzip -t /tmp/pharaonic-ci-archive/package.zip
           files="$(unzip -Z1 /tmp/pharaonic-ci-archive/package.zip)"
-          for required in dist/livewire-select2.js resources/lang/en/messages.php resources/lang/ar/messages.php routes/select2.php; do
+          for required in dist/livewire-select2.js resources/lang/en/messages.php resources/lang/ar/messages.php routes/select2.php resources/boost/guidelines/core.blade.php resources/boost/skills/select2-development/SKILL.md; do
             grep -qxF "$required" <<<"$files" || { echo "Missing from the archive: $required" >&2; exit 1; }
           done
           if grep -q '^tests/' <<<"$files"; then
