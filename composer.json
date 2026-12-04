@@ -24,7 +24,7 @@
     "source": "https://github.com/Pharaonic/livewire-select2"
   },
   "require": {
-    "php": ">=8.1 <8.6",
+    "php": ">=8.1 <8.7",
     "illuminate/http": "^10.16 || ^11.0 || ^12.0 || ^13.0",
     "illuminate/routing": "^10.16 || ^11.0 || ^12.0 || ^13.0",
     "illuminate/support": "^10.16 || ^11.0 || ^12.0 || ^13.0",
@@ -35,9 +35,9 @@
   "require-dev": {
     "laravel/pint": "^1.20",
     "orchestra/testbench": "^8.0 || ^9.0 || ^10.0 || ^11.0",
-    "pestphp/pest": "^1.23 || ^3.8 || ^4.0",
+    "pestphp/pest": "^1.23 || ^3.8 || ^4.0 || ^5.3.4",
     "phpstan/phpstan": "^2.1.33",
-    "phpunit/phpunit": "^9.6.33 || ^11.5.50 || ^12.5.8"
+    "phpunit/phpunit": "^9.6.33 || ^11.5.50 || ^12.5.8 || ^13.4.5"
   },
   "autoload": {
     "psr-4": {
