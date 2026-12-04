@@ -14,7 +14,7 @@ composer require pharaonic/livewire-select2:^4.0
 
 | | 3.x | 4.x |
 | --- | --- | --- |
-| PHP | 8.1 to 8.5 | 8.1 to 8.5 |
+| PHP | 8.1 to 8.6 | 8.1 to 8.6 |
 | Livewire | 3.8.3+ | 4.3.4+ |
 | Laravel | 10.15+, 11, 12, 13 | 10.16+, 11, 12, 13 |
 
@@ -34,7 +34,7 @@ composer require pharaonic/livewire-select2:^4.0
 
 | | 1.2 | 4.x |
 | --- | --- | --- |
-| PHP | 7.2+ | 8.1 to 8.5 |
+| PHP | 7.2+ | 8.1 to 8.6 |
 | Livewire | 2.0+ | 4.3.4+ |
 | Laravel | through Livewire | 10.16+, 11, 12, 13 |
 

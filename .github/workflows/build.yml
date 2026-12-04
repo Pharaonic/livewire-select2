@@ -140,6 +140,7 @@ jobs:
           - { php: "8.3", laravel: "13", constraints: "--with laravel/framework:^13.0 --with orchestra/testbench:^11.0", browser: true }
           - { php: "8.4", laravel: "13", constraints: "--with laravel/framework:^13.0 --with orchestra/testbench:^11.0", browser: false }
           - { php: "8.5", laravel: "13", constraints: "--with laravel/framework:^13.0 --with orchestra/testbench:^11.0", browser: false }
+          - { php: "8.6", laravel: "13", constraints: "--with laravel/framework:^13.0 --with orchestra/testbench:^11.0", browser: false }
         dependencies:
           - lowest
           - highest
