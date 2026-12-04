@@ -7,7 +7,7 @@ Every combination below installs with Composer and passes PHPStan and the PHP su
 | 4.x | 4.3.4+ | 10.16+ | 8.1, 8.2, 8.3 | Chromium, Firefox, WebKit |
 | 4.x | 4.3.4+ | 11 | 8.2, 8.3, 8.4 | Chromium, Firefox, WebKit |
 | 4.x | 4.3.4+ | 12 | 8.2, 8.3, 8.4, 8.5 | Chromium, Firefox, WebKit |
-| 4.x | 4.3.4+ | 13 | 8.3, 8.4, 8.5 | Chromium, Firefox, WebKit |
+| 4.x | 4.3.4+ | 13 | 8.3, 8.4, 8.5, 8.6 | Chromium, Firefox, WebKit |
 
 The browser suite uses jQuery 4 and Select2 4.1. Laravel 10 starts at 10.16, because Livewire 4.3.4 registers its Blade precompiler with `prepareStringsForCompilationUsing()`, which earlier Laravel 10 releases do not have.
 
