@@ -14,7 +14,7 @@ One line per Livewire major, each on the Assistant line of the same major. `deve
 | --- | --- | --- | --- | --- |
 | 1.x | `>=1.3.0 <1.3.7 \|\| >=1.3.8 <2.0` | `^1.0` | `^7.30 \|\| ^8.75` | `>=7.4 <8.0` |
 | 2.x | `^2.12.7` | `^2.0` | `^7.30 \|\| ^8.75 \|\| ^9.0 \|\| ^10.0` | `>=8.0 <8.4` |
-| 3.x | `^3.8.3` | `^3.0` | `^10.15 \|\| ^11.0 \|\| ^12.0 \|\| ^13.0` | `>=8.1 <8.6` |
+| 3.x | `^3.8.3` | `^3.0` | `^10.15 \|\| ^11.0 \|\| ^12.0 \|\| ^13.0` | `>=8.1 <8.7` |
 
 Versions are `N.minor.patch`, where `N` is the Livewire major. Releases 1.0.0 to 1.2.0 predate this scheme and were built for Livewire 2; the 1.x line continues at 1.3.0 for Livewire 1, and 2.x is their successor.
 
@@ -44,7 +44,7 @@ Versions are `N.minor.patch`, where `N` is the Livewire major. Releases 1.0.0 to
 - 1.x: every genuine Livewire 1 release requires PHP 7, so the line runs on PHP 7.4. Pint lives in `tools/pint` and runs on PHP 8.1. `livewire/livewire` 1.3.7 contains Livewire 2 code and is excluded. The advisory ignore list adds Livewire 1 (CVE-2024-47823 has no Livewire 1 fix) and `zbateson/mail-mime-parser`.
 - Outside `wire:ignore`, Select2's own `MutationObserver` is disconnected: on Livewire 2 it reacts to the half-done morph and throws, and `update()` rebuilds the widget after the morph anyway.
 - 2.x: Livewire 2 supports Laravel 7 to 10, so one line covers four Laravel majors, each on the PHP minors it supports (8.0 to 8.3). `^2.12.7` keeps every Livewire release with CVE-2024-47823 out. `.defer` writes are deferred through the bridge; they settle only with the next request, so `wire:change` is fired right away instead of after the write. `composer check`, including Pint, runs on PHP 8.0 with the highest dependencies, which resolve Laravel 9.
-- 3.x: Livewire 3 supports Laravel 10 to 13 on PHP 8.1 to 8.5, with the Laravel floor at 10.15 (Livewire 3.8.3 calls `Stringable::isUrl()`) and `^3.8.3` keeping every known Livewire advisory out. Plain `wire:model` is deferred; `.live`, `.change`, `.lazy`, and `.blur` are live. `$this->id` throws on Livewire 3 components, so fixtures use `$this->getId()`. The script tags carry `data-navigate-once` for `wire:navigate`. One `composer.json` spans Pest 1 to Pest 4 like the Assistant's 3.x. `composer check` runs on PHP 8.1 with the highest dependencies.
+- 3.x: Livewire 3 supports Laravel 10 to 13 on PHP 8.1 to 8.6, with the Laravel floor at 10.15 (Livewire 3.8.3 calls `Stringable::isUrl()`) and `^3.8.3` keeping every known Livewire advisory out. Plain `wire:model` is deferred; `.live`, `.change`, `.lazy`, and `.blur` are live. `$this->id` throws on Livewire 3 components, so fixtures use `$this->getId()`. The script tags carry `data-navigate-once` for `wire:navigate`. One `composer.json` spans Pest 1 to Pest 5 like the Assistant's 3.x. `composer check` runs on PHP 8.1 with the highest dependencies.
 - The advisory ignore list covers the Laravel framework tree of the line, which no longer receives security fixes, following the Laravel DNA.
 
 ## Verification
