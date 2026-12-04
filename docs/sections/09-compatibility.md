@@ -7,7 +7,7 @@ Every combination below installs with Composer and passes PHPStan and the PHP su
 | 3.x | 3.8.3+ | 10.15+ | 8.1, 8.2, 8.3 | Chromium, Firefox, WebKit |
 | 3.x | 3.8.3+ | 11 | 8.2, 8.3, 8.4 | Chromium, Firefox, WebKit |
 | 3.x | 3.8.3+ | 12 | 8.2, 8.3, 8.4, 8.5 | Chromium, Firefox, WebKit |
-| 3.x | 3.8.3+ | 13 | 8.3, 8.4, 8.5 | Chromium, Firefox, WebKit |
+| 3.x | 3.8.3+ | 13 | 8.3, 8.4, 8.5, 8.6 | Chromium, Firefox, WebKit |
 
 The browser suite uses jQuery 4 and Select2 4.1. Laravel 10 starts at 10.15, because Livewire 3.8.3 renders its scripts with `Stringable::isUrl()`, which earlier Laravel 10 releases do not have.
 

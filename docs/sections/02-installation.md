@@ -4,7 +4,7 @@ Install the package with Composer, keep jQuery and Select2 on the page, and load
 
 ### Requirements
 
-- PHP 8.1 to 8.5, as supported by your Laravel version
+- PHP 8.1 to 8.6, as supported by your Laravel version
 - Laravel 10.15+, 11, 12, or 13
 - Livewire 3.8.3 or later (see [Compatibility](#compatibility))
 - jQuery and Select2 4, loaded by your application

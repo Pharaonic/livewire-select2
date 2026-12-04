@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here.
 
+## 3.2.0 - Unreleased
+
+### Added
+
+- Supports PHP 8.6, on Laravel 13. Pest 4 cannot install on PHP 8.6, so the development dependencies also allow Pest 5 from 5.3.4 with PHPUnit 13 from 13.4.5.
+
 ## 3.1.0 - 2026-12-02
 
 ### Added
