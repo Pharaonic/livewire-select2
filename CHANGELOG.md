@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here.
 
+## 2.1.1 - 2027-01-02
+
+### Fixed
+
+- The installation guide lists every package to allow so that Composer resolves a fresh Laravel 7, 8, 9, or 10 application. Newer security advisories had made the earlier lists incomplete.
+
 ## 2.1.0 - 2026-12-02
 
 ### Added
