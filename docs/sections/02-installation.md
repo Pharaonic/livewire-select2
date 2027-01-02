@@ -19,7 +19,15 @@ composer require pharaonic/livewire-select2
 Composer also installs `pharaonic/livewire-assistant`. Laravel discovers both service providers automatically. There is nothing to publish and no configuration file. To change the package's error messages, publish its English and Arabic translations with `php artisan vendor:publish --tag=select2-translations`.
 
 :::warning Composer and unmaintained Laravel versions
-Livewire 3.8.3 and later, Laravel 12, and Laravel 13 have no known advisories. Every Laravel 10 and 11 release has security advisories that no release in its major fixes, and recent Composer versions refuse to install or update them until you allow them. If you accept the risk, allow `laravel/framework`, the only package to allow on Laravel 10 or 11 with Livewire 3:
+Livewire 3.8.3 and later, Laravel 12, and Laravel 13 have no known advisories. Every Laravel 10 and 11 release has security advisories that no release in its major fixes, and recent Composer versions refuse to install or update them until you allow them. If you accept the risk, allow the affected packages in your application's `composer.json`.
+
+On Laravel 10:
+
+```bash title="Terminal" no-line-numbers
+composer config --json policy.advisories.ignore '{"laravel/framework": "No fixed release within this Laravel major.", "laravel/serializable-closure": "No fixed release within this Laravel major.", "nesbot/carbon": "No fixed release within this Laravel major."}'
+```
+
+On Laravel 11:
 
 ```bash title="Terminal" no-line-numbers
 composer config --json policy.advisories.ignore '{"laravel/framework": "No fixed release within this Laravel major."}'
