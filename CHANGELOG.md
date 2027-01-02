@@ -2,6 +2,12 @@
 
 All notable changes to this project are documented here.
 
+## 4.2.1 - 2027-01-02
+
+### Fixed
+
+- The installation guide lists every package to allow so that Composer resolves a fresh Laravel 10 application: `laravel/serializable-closure` and `nesbot/carbon` were missing.
+
 ## 4.2.0 - 2026-12-04
 
 ### Added
