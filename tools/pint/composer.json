@@ -11,6 +11,13 @@
     "platform": {
       "php": "8.1.0"
     },
+    "policy": {
+      "advisories": {
+        "ignore": {
+          "laravel/pint": "Development only; no fixed release runs on PHP 8.1."
+        }
+      }
+    },
     "sort-packages": true
   }
 }
