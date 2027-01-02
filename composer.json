@@ -81,7 +81,10 @@
       "advisories": {
         "block": false,
         "ignore": {
-          "laravel/framework": "No fixed release within Laravel 10 or 11; the application chooses the framework release."
+          "laravel/framework": "No fixed release within Laravel 10 or 11; the application chooses the framework release.",
+          "laravel/pint": "Development only; no fixed release runs on PHP 8.1.",
+          "laravel/serializable-closure": "No fixed release within Laravel 10; the application chooses the framework release.",
+          "nesbot/carbon": "No fixed release within Laravel 10; the application chooses the framework release."
         }
       }
     },
